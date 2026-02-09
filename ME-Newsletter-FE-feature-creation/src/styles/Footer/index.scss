@@ -1,0 +1,99 @@
+.footer-main-container {
+  background-color: #0e0d5c;
+  width: 100%;
+
+  @media screen and (max-width: 600px) {
+    .logo-img {
+      width: 100% !important;
+    }
+  }
+
+  .sec-row {
+    display: flex;
+    justify-content: end;
+  }
+
+  @media screen and (max-width: 600px) {
+    .sec-row {
+      display: flexn !important;
+      justify-content: center !important;
+    }
+    .footer-content {
+      font-family: "Kepler Std";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 18px !important;
+      line-height: 24px !important;
+      text-align: center;
+      color: #ffffff;
+    }
+  }
+
+  .seperater {
+    color: white;
+  }
+
+  .visitBtn {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 169.1%;
+    text-align: right;
+    letter-spacing: 0.14em;
+    text-decoration-line: underline;
+    color: #ffffff;
+  }
+
+  .footer-content {
+    font-family: "Kepler Std";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 28px;
+    color: #ffffff;
+  }
+
+  .primary-row {
+    padding: 20px 0px;
+    .logo-img {
+      width: 200px;
+    }
+    .link {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+      color: #ffffff;
+    }
+    .link-visit {
+      display: flex;
+      align-items: center;
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+      color: #ffffff;
+    }
+    .link-end {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 500;
+      font-size: 12px;
+      line-height: 15px;
+      color: #ffffff;
+      // margin-bottom: 60px;
+    }
+    .activeBtn {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 20px;
+      text-decoration-line: underline;
+      color: #ffffff;
+    }
+  }
+}

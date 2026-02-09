@@ -1,0 +1,58 @@
+.practicals-component-container {
+  .container-dots {
+    margin-top: 60px;
+  }
+  .practical-heading {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 49px;
+    color: #315563;
+  }
+  .show-more {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 17px;
+    text-decoration-line: underline;
+    color: #b74d1d;
+    margin-bottom: 55px;
+  }
+
+  @media screen and (min-width: 1000px) {
+    .card-holder-container {
+      display: flex;
+      justify-content: start;
+    }
+  }
+}
+
+.practical-listing-main-container {
+  .practical-listing-main-row {
+    .back-btn-holder {
+      margin-top: 60px;
+      .back-btn {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 400;
+        font-size: 16px;
+        margin-left: 20px;
+        line-height: 19px;
+        color: #090835 !important;
+      }
+    }
+    .practical-heading {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 34px;
+      line-height: 49px;
+      color: #315563;
+    }
+    .container-dots {
+      margin-top: 60px;
+    }
+  }
+}

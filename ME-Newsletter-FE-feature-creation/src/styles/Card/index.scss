@@ -1,0 +1,103 @@
+.card-main-container {
+  .ant-card-body {
+    padding: 0px !important;
+  }
+  .image {
+    width: 100%;
+    height: 100%;
+  }
+  @media screen and (max-width: 600px) {
+    .heading {
+      font-family: "Kepler Std";
+      font-style: normal;
+      font-weight: 500 !important;
+      font-size: 20px !important;
+      line-height: 24px !important;
+      color: #0e0d5c;
+    }
+    .heading-holder {
+      flex-direction: row-reverse;
+      gap: 10px;
+    }
+  }
+
+  .content-holder {
+    max-width: 600px !important;
+    .region {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 12px;
+      line-height: 15px;
+      color: #b74d1d;
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      padding: 4px 12px;
+      gap: 8px;
+      background: #edd8cf;
+      border: 1px solid #d19175;
+      border-radius: 16px;
+    }
+    .date {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 14px;
+      color: #9999ab;
+    }
+    .read-more {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 12px;
+      line-height: 15px;
+      text-decoration-line: underline;
+      color: #b74d1d;
+    }
+    .content {
+      font-family: "Kepler Std";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 24px;
+      /* or 150% */
+
+      /* Dark/1000 */
+
+      color: #090835;
+    }
+    .heading-holder {
+      display: flex;
+      .heading {
+        font-family: "Kepler Std";
+        font-style: normal;
+        font-weight: 500;
+        font-size: 24px;
+        line-height: 29px;
+
+        /* Primary/Blue 1000 */
+
+        color: #0e0d5c;
+      }
+      .number {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 24px;
+        color: #9999ab;
+        background: #f8f8fc;
+        border: 1px solid #9999ab;
+        border-radius: 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 10px;
+        gap: 8px;
+        max-height: 44px;
+      }
+    }
+  }
+}

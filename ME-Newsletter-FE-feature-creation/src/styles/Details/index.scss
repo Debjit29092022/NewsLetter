@@ -1,0 +1,86 @@
+.detail-page-main-container {
+  .back-btn-holder {
+    margin-top: 60px;
+    .back-btn {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+      color: #090835 !important;
+    }
+  }
+  .desc-row-holder {
+    margin-top: 70px;
+    .desc-row {
+      .latest-articles {
+        margin-top: 60px;
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 34px;
+        line-height: 49px;
+        color: #315563;
+      }
+      .latest-updates {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 34px;
+        line-height: 49px;
+        color: #315563;
+      }
+      .region {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 12px;
+        line-height: 15px;
+        color: #b74d1d;
+        padding: 4px 12px;
+        gap: 8px;
+        background: #edd8cf;
+        border: 1px solid #d19175;
+        border-radius: 16px;
+      }
+      .social-icon {
+        .likedIcon {
+          display: flex;
+          flex-direction: row;
+          align-items: flex-start;
+          justify-content: center;
+          padding: 8px 12px;
+          gap: 8px;
+          width: 80px;
+          height: 32px;
+          background: #0e0d5c;
+          font-family: "Helvetica Neue";
+          font-style: normal;
+          font-weight: 700;
+          font-size: 12px;
+          line-height: 15px;
+          color: #ffffff;
+          border-radius: 32px;
+        }
+      }
+    }
+    .name-holder {
+      .name {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 20px;
+        color: #b74d1d;
+      }
+      .date {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 400;
+        font-size: 12px;
+        line-height: 14px;
+        color: #9999ab;
+      }
+    }
+  }
+}

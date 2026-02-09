@@ -1,0 +1,81 @@
+.update-card-main-container {
+  // background-color: rgba(176, 174, 172, 0.15);
+  padding: 20px 12px 0px 0px;
+  min-height: 18vh !important;
+  // height: 192px;
+  border-radius: 12px;
+  .heading {
+    font-family: "Kepler Std";
+    font-style: normal;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 24px;
+    color: #0e0d5c;
+  }
+
+  .amount-holder {
+    display: flex;
+    justify-content: end;
+    .amount {
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 700;
+      font-size: 20px;
+      line-height: 24px;
+      color: #9999ab; /* Auto layout */
+      display: flex;
+      padding: 10px;
+      gap: 8px;
+      background: #f8f8fc;
+      border: 1px solid #9999ab;
+      border-radius: 32px;
+      max-height: 44px;
+      max-width: 43px;
+    }
+  }
+
+  .region {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 15px;
+    color: #b74d1d;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 4px 12px;
+    gap: 8px;
+    background: #edd8cf;
+    border: 1px solid #d19175;
+    border-radius: 16px;
+  }
+
+  .date {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+    color: #9999ab;
+  }
+
+  .content {
+    font-family: "Kepler Std";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #090835;
+  }
+  .read-more {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 15px;
+    text-decoration-line: underline;
+    color: #b74d1d;
+  }
+}

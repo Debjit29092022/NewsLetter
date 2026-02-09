@@ -1,0 +1,58 @@
+.header-main-container {
+  padding: 24px 0px;
+  .input-field {
+    border-radius: 28px;
+    padding: 12px 16px;
+    gap: 8px;
+    min-width: 368px;
+
+    .ant-input {
+      color: #0e0d5c;
+      font-family: "Helvetica Neue";
+      font-style: normal;
+      font-weight: 400;
+      font-size: 16px;
+      line-height: 19px;
+    }
+  }
+
+  .header-row {
+    display: flex;
+    justify-content: space-between;
+
+    .inner-row {
+      display: flex;
+      justify-content: space-between;
+
+      .activeBtn {
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 20px;
+        text-decoration-line: underline;
+        color: #0e0d5c;
+      }
+      .non-activeBtn {
+        color: #9b9bba;
+        font-family: "Helvetica Neue";
+        font-style: normal;
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 20px;
+      }
+
+      .input-holder {
+        .ant-input-affix-wrapper:hover {
+          border-color: #0e0d5c !important;
+        }
+
+        .ant-input-affix-wrapper-focused {
+          border-color: #0e0d5c !important;
+          z-index: 1;
+          box-shadow: none !important;
+        }
+      }
+    }
+  }
+}

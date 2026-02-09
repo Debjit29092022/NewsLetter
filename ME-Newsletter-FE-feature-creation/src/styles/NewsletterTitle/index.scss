@@ -1,0 +1,49 @@
+.main-container-newsletter-title {
+  background-color: #efefee;
+  padding-top: 20px !important;
+
+  .content {
+    font-family: "Kepler Std";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 34px;
+    line-height: 48px;
+    color: #6c6867;
+    margin-left: 30px !important;
+  }
+  .region {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 700;
+    font-size: 16px;
+    max-width: 141px;
+    text-align: center;
+    max-height: 22px;
+    padding: 1px;
+    color: #b74d1d;
+  }
+
+  @media screen and (max-width: 600px) {
+    .content {
+      font-weight: 700 !important;
+      font-size: 24px !important;
+      line-height: 29px !important;
+      margin-left: 0px !important;
+    }
+    .date {
+      margin-left: 0px !important;
+    }
+    padding-bottom: 20px !important;
+  }
+
+  .date {
+    font-family: "Helvetica Neue";
+    font-style: normal;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 19px;
+    color: #000000;
+    opacity: 0.5;
+    margin-left: 30px;
+  }
+}
